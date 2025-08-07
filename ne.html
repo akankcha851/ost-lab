@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hostel Form</title>
+  <style>
+    body {
+      background-color: beige;
+    }
+    img {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1><b><u>My Hostel Details</u></b></h1>
+  <h2>KRISHNA HOSTEL</h2>
+  <img src="https://www.igdtuw.ac.in/images/hostel.png" height="200" alt="Hostel Image"><br>
+
+  <form action="/action_page.php">
+    <label for="files">Select an image of the candidate:</label>
+    <input type="file" id="files" name="files" multiple><br><br>
+
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname" value="AKANKCHA"><br><br>
+
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname" value="KUMARI"><br><br>
+
+    <label for="datepicker"><b>Date of Birth:</b></label> 
+    <input type="date" name="datepicker" id="datepicker"><br><br>
+
+    <p>Which year you belong to:</p>
+    <input type="radio" id="1st" name="year" value="1st">
+    <label for="1st">1st</label><br>
+    <input type="radio" id="2nd" name="year" value="2nd">
+    <label for="2nd">2nd</label><br>
+    <input type="radio" id="3rd" name="year" value="3rd">
+    <label for="3rd">3rd</label><br>
+    <input type="radio" id="4th" name="year" value="4th">
+    <label for="4th">4th</label><br><br>
+
+    <label for="father">Father's name:</label>
+    <input type="text" id="father" name="father" value="RAJESH KUMAR"><br><br>
+
+    <label for="mother">Mother's name:</label>
+    <input type="text" id="mother" name="mother" value="ANITA KUMARI"><br><br>
+
+    <label for="address">Address:</label><br>
+    <textarea name="address" rows="5" cols="30">Krishna hostel</textarea><br><br>
+
+    <label for="seaters">Number of seaters you want:</label>
+    <select id="seaters" name="seaters">
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+    </select><br><br>
+
+    <label for="phone">Enter a phone number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="123-45-678-56" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}-[0-9]{2}"><br><br>
+
+    <label for="doj">Date of Joining:</label>
+    <input type="date" id="doj" name="doj"><br><br>
+
+    <label for="mother_tongue">Mother Tongue:</label>
+    <select name="mother_tongue" id="mother_tongue">
+      <option value="English">English</option>
+      <option value="Hindi">Hindi</option>
+      <option value="Marathi">Marathi</option>
+    </select><br><br>
+
+    <button type="submit" name="btn">Submit</button>
+  </form>
+</body>
+</html>
